@@ -1,0 +1,6 @@
+# robots.txt — list ONLY the sitemap index. Family sitemaps stay
+# unlisted (they're still crawlable); Bing gets the corpus via
+# IndexNow (scripts/indexnow-ping.mjs), not robots.txt.
+User-agent: *
+Allow: /
+Sitemap: https://example.com/sitemap.xml

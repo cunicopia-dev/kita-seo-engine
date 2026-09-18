@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sitemap.xml — the sitemap INDEX. robots.txt lists ONLY this file;
+     never the family sitemaps directly. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://example.com/sitemap-main.xml</loc></sitemap>
+  <sitemap><loc>https://example.com/record-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://example.com/tier1-sitemap.xml</loc></sitemap>
+</sitemapindex>

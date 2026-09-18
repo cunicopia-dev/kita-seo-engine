@@ -1,0 +1,10 @@
+node_modules/
+.env
+.DS_Store
+dist/
+dist-*/
+work/
+*.tar.gz
+._*
+public/tier1-sitemap.xml
+__pycache__/

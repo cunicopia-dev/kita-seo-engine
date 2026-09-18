@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- entity-page-template.html — long-tail record page head template
+     (kita-seo-engine, Track B: direct-HTML generation).
+     Your generator fills {placeholders} per record; {{DOUBLE}} placeholders
+     are app-level (filled once from env). See track-b/generate.py. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{seo_title} | {{APP_NAME}}</title>
+  <meta name="description" content="{seo_description}">
+  <meta name="keywords" content="{seo_keywords}">
+  <meta property="og:title" content="{seo_title}">
+  <meta property="og:description" content="{seo_description}">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://{{APP_URL}}{canonical}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{seo_title}">
+  <meta name="twitter:description" content="{seo_description}">
+  <meta property="article:published_time" content="{date_published}">
+  <link rel="canonical" href="https://{{APP_URL}}{canonical}">
+  <link rel="stylesheet" href="/records/styles.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "{headline}",
+    "description": "{summary}",
+    "datePublished": "{date_published}",
+    "publisher": {
+      "@type": "Organization",
+      "name": "{{APP_NAME}}",
+      "url": "https://{{APP_URL}}"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Conversion banner: every SEO page is a landing page. One CTA, above the fold. -->
+  <div class="promo-banner">
+    <span>{promo_line}</span>
+    <a href="https://{{APP_URL}}/signup">Start Free →</a>
+  </div>
+
+  <header>
+    <a href="https://{{APP_URL}}">{{APP_NAME}}</a>
+    <nav>
+      <a href="https://{{APP_URL}}/pricing">Pricing</a>
+      <a href="https://{{APP_URL}}/signup">Sign Up Free</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>{headline}</h1>
+      <p class="lede">{summary}</p>
+      {body_html}
+    </article>
+
+    <!-- Internal linking: related records keep crawlers moving and spread rank.
+         Generate 5-10 links per page from the same entity / category. -->
+    <section class="related">
+      <h2>Related</h2>
+      {related_links_html}
+    </section>
+
+    <!-- Breadcrumb schema aid: entity → record hierarchy as plain links. -->
+    <nav class="breadcrumbs">
+      <a href="https://{{APP_URL}}">Home</a> /
+      <a href="https://{{APP_URL}}/record/{entity_slug}">{entity_name}</a> /
+      <span>{headline}</span>
+    </nav>
+  </main>
+</body>
+</html>
