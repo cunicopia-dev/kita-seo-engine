@@ -107,3 +107,10 @@ but stays in env so the script works unchanged across environments.
    burst gets flagged as batch mode.
 
 Full write-up: [`docs/pattern.md`](docs/pattern.md).
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-seo-engine, keep the NOTICE with your copy.
+
+kita-seo-engine is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
